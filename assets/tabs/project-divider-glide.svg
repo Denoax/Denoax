@@ -76,9 +76,4 @@
     </g>
   </g>
   <rect class="facet" opacity="0" x="39%" width="22%" height="4" fill="url(#bloom)"/>
-  <svg x="50%" width="24" height="4" overflow="visible">
-    <path d="M-10 0h20v4h-20Z" fill="#10141d"/>
-    <path d="M-6 2 0 0 6 2 0 4Z" fill="#d1d8e6"/>
-    <path class="facet" opacity="0" d="M-9 2 0 0 9 2 0 4Z" fill="white"/>
-  </svg>
 </svg>

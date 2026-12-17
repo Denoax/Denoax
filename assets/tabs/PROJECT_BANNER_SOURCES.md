@@ -125,4 +125,4 @@ The orange cat from the original [Open Kattis banner](https://github.com/Denoax/
 
 ## Profile dividers
 
-Each [silver divider](project-divider-glide.svg) is four pixels tall. Two highlights travel from the diamond to the edges every four seconds. The line and diamond stay still when reduced motion is enabled.
+Each [silver divider](project-divider-glide.svg) is four pixels tall. Two highlights travel from the center to the edges every four seconds. The line stays still when reduced motion is enabled.
