@@ -30,7 +30,7 @@
 # MANI MARAMI MILANI
 **Computer Science × Mathematics**<br>
 
-[Portfolio](https://manimarami.com) · [GitHub projects](https://github.com/Denoax?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/mani-marami-milani-8713a7309/) · [Amethyst desktop](https://denoax.github.io/cachyos-amethyst-dotfiles/) · [Pelagic live experience](https://denoax.github.io/pelagic-jellyfish-webgl/) · [Visual Music](https://denoax.github.io/visual-music/)
+[Portfolio](https://manimarami.com) · [GitHub projects](https://github.com/Denoax?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/mani-marami-milani-8713a7309/) · [Kattnip](https://github.com/Denoax/Kattnip) · [Amethyst desktop](https://denoax.github.io/cachyos-amethyst-dotfiles/) · [Pelagic live experience](https://denoax.github.io/pelagic-jellyfish-webgl/) · [Visual Music](https://denoax.github.io/visual-music/)
 
 </div>
 
