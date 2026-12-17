@@ -104,3 +104,7 @@ The existing `hermes-local-model-banner.png` artwork is moved from near the bott
 # Kattnip
 
 The [Kattnip project](https://github.com/Denoax/Kattnip-site) sits between Portfolio and CachyOS. Its [banner](https://github.com/Denoax/Kattnip-site/tree/main/assets/banner) pairs the tabby with the [site footer’s](https://denoax.github.io/Kattnip-site/) Instrument Sans wordmark. The monochrome Earth and sky adapt [Solar System Scope textures](https://www.solarsystemscope.com/textures/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The 1200 × 400 animation loops in 11.7 seconds. Reduced motion shows its first frame.
+
+## Kona Desktop and Visual Music
+
+The two rows use the original 990 × 352 SVGs from their project repositories. [Kona Desktop](https://github.com/Denoax/konata-hyprland-dotfiles/blob/main/showcase/MOTION_SOURCE.md#dawn-over-the-pass) pairs a layered alpine skyline with Bodoni Moda. [Visual Music](https://github.com/Denoax/visual-music/tree/main/showcase/github) uses two travelling bands of light and a Fraunces wordmark. Both respect reduced motion. The earlier GIFs remain available as historical captures.

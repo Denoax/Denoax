@@ -13,11 +13,11 @@
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
 <a href="https://github.com/Denoax/codex-hermes-router"><img src="./assets/tabs/codex-hermes-static-banner.webp" alt="Codex × Hermes — authority-aware local inference offload" width="100%" align="left"></a>
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
-<a href="https://github.com/Denoax/konata-hyprland-dotfiles"><img src="./assets/tabs/kona-desktop-loop.gif" alt="Kona Desktop V3 — original native desktop motion at 30 fps" width="100%" align="left"></a>
+<a href="https://github.com/Denoax/konata-hyprland-dotfiles"><img src="https://raw.githubusercontent.com/Denoax/konata-hyprland-dotfiles/9b779b9c1af489eda042040ce8e098debf4e67b8/showcase/assets/v3/kona-dawn.svg" alt="Kona Desktop — dawn over a mountain lake" width="100%" align="left"></a>
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
 <a href="https://github.com/Denoax/Kattis"><img src="./assets/tabs/kattis-static-banner.webp" alt="Competitive Programming — Open Kattis C++ solutions" width="100%" align="left"></a>
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
-<a href="https://github.com/Denoax/visual-music"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/tabs/visual-music-loop-poster.webp?v=clean-title"><img src="./assets/tabs/visual-music-loop.gif?v=clean-title" alt="Visual Music — music-reactive LED waves and low flight" width="100%" align="left"></picture></a>
+<a href="https://github.com/Denoax/visual-music"><img src="https://raw.githubusercontent.com/Denoax/visual-music/a19bdd982c13a042e4756b36730f3b017fae504e/showcase/github/visual-music.svg" alt="Visual Music — waves of amber and blue light" width="100%" align="left"></a>
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
 <a href="https://www.linkedin.com/in/mani-marami-milani-8713a7309/"><img src="./assets/tabs/canada-flag-hd-loop.gif" alt="Government of Canada and Agriculture and Agri-Food Canada — real Canadian flag in the wind" width="100%" align="left"></a>
 <br clear="all">
