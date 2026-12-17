@@ -108,3 +108,13 @@ The [Kattnip project](https://github.com/Denoax/Kattnip-site) sits between Portf
 ## Kona Desktop and Visual Music
 
 These rows use the same GIFs as their project READMEs. [Kona Desktop](https://github.com/Denoax/konata-hyprland-dotfiles/blob/main/showcase/MOTION_SOURCE.md#desktop-tour-banner) shows the real shell and launcher. [Visual Music](https://github.com/Denoax/visual-music/tree/main/showcase/github) uses a recorded flight over the LED floor. Each link points to the original project. The stills come from the first frame of each loop.
+
+## janktrace
+
+The [janktrace](https://github.com/Denoax/janktrace) banner follows Visual Music. Its [animated trace](https://github.com/Denoax/janktrace/blob/dc6b9d29336f22c56c38f63ee1dc26759a8fc73a/showcase/janktrace.gif) marks the 80 ms and 60 ms tasks from the project’s example. The profile and repository use the same GIF and still.
+
+## Government of Canada
+
+The [animated banner](government-of-canada.gif) links to Mani’s experience at Agriculture and Agri-Food Canada. A custom fabric animation carries the maple leaf across the right side. The fabric uses the [Canadian flag geometry](https://github.com/hampusborgos/country-flags/blob/main/svg/ca.svg) from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Canada.svg). The lettering uses Fraunces, DM Sans and Inter.
+
+The 1080 × 384 GIF runs for 4.32 seconds at 25 fps. Visitors who prefer reduced motion see the [opening frame](government-of-canada-still.png). The [earlier flag footage](canada-flag-source.json) remains archived.

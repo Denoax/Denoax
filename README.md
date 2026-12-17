@@ -21,7 +21,7 @@
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
 <a href="https://github.com/Denoax/janktrace"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Denoax/janktrace/dc6b9d29336f22c56c38f63ee1dc26759a8fc73a/showcase/janktrace-still.png"><img src="https://raw.githubusercontent.com/Denoax/janktrace/dc6b9d29336f22c56c38f63ee1dc26759a8fc73a/showcase/janktrace.gif" alt="janktrace — two long tasks on the renderer main thread, 80 ms at +19 ms and 60 ms at +119 ms" width="100%" align="left"></picture></a>
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
-<a href="https://www.linkedin.com/in/mani-marami-milani-8713a7309/"><img src="./assets/tabs/canada-flag-hd-loop.gif" alt="Government of Canada and Agriculture and Agri-Food Canada — real Canadian flag in the wind" width="100%" align="left"></a>
+<a href="https://www.linkedin.com/in/mani-marami-milani-8713a7309/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/tabs/government-of-canada-still.png"><img src="./assets/tabs/government-of-canada.gif" alt="Government of Canada — Agriculture and Agri-Food Canada · FSWEP and co-op terms I, II and III" width="100%" align="left"></picture></a>
 <br clear="all">
 </div>
 
