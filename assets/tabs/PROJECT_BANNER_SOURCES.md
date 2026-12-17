@@ -103,4 +103,4 @@ The existing `hermes-local-model-banner.png` artwork is moved from near the bott
 
 # Kattnip
 
-The Kattnip banner follows Portfolio and precedes CachyOS. It opens the [project](https://github.com/Denoax/Kattnip-site). The [motion and still files](https://github.com/Denoax/Kattnip-site/tree/main/assets/banner) use the supplied halftone animation, the Kattnip tabby, Instrument Sans and Instrument Serif. The slow loop runs for 11.7 seconds. Reduced motion selects the first frame.
+The [Kattnip project](https://github.com/Denoax/Kattnip-site) sits between Portfolio and CachyOS. Its [banner](https://github.com/Denoax/Kattnip-site/tree/main/assets/banner) pairs the tabby with the [site footer’s](https://denoax.github.io/Kattnip-site/) Instrument Sans wordmark. The monochrome Earth and sky adapt [Solar System Scope textures](https://www.solarsystemscope.com/textures/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The 1200 × 400 animation loops in 11.7 seconds. Reduced motion shows its first frame.
