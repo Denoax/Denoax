@@ -121,8 +121,8 @@ The 1080 × 384 GIF runs for 4.32 seconds at 25 fps. Visitors who prefer reduced
 
 ## Competitive Programming
 
-The banner follows the knight search in [Hiding Places](https://github.com/Denoax/Kattis/blob/main/assets/MOTION_SOURCE.md#hiding-places). The profile and the repository share the 7.2-second animation and the same reduced-motion still. The profile links to the repository, where the banner opens Mani’s Open Kattis profile.
+The orange cat from the original [Open Kattis banner](https://github.com/Denoax/Kattis/blob/440528fc1e778f3bd30b33a85317273338048d2a/assets/mani-competitive-programming-banner.png) sits in front of the C++ solution to [Baloni](https://github.com/Denoax/Kattis/blob/440528fc1e778f3bd30b33a85317273338048d2a/Baloni.cpp). Both READMEs use the [same 10-second loop and reduced-motion still](https://github.com/Denoax/Kattis/blob/440528fc1e778f3bd30b33a85317273338048d2a/assets/MOTION_SOURCE.md#open-kattis).
 
 ## Profile dividers
 
-A [single graphite line](project-divider-mist.svg) fades toward both edges. Its five-pixel strip stays the same height at every width.
+A [silver rule with a centered diamond](project-divider-pearl.svg) separates each pair of projects. The line fades toward the edges and the strip stays nine pixels high at every width.
