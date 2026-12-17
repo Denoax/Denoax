@@ -13,11 +13,11 @@
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
 <a href="https://github.com/Denoax/codex-hermes-router"><img src="./assets/tabs/codex-hermes-static-banner.webp" alt="Codex × Hermes — authority-aware local inference offload" width="100%" align="left"></a>
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
-<a href="https://github.com/Denoax/konata-hyprland-dotfiles"><img src="https://raw.githubusercontent.com/Denoax/konata-hyprland-dotfiles/9b779b9c1af489eda042040ce8e098debf4e67b8/showcase/assets/v3/kona-dawn.svg" alt="Kona Desktop — dawn over a mountain lake" width="100%" align="left"></a>
+<a href="https://github.com/Denoax/konata-hyprland-dotfiles"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Denoax/konata-hyprland-dotfiles/0245dc8417847d5ebf4cfa71b369112e3a106269/showcase/assets/v3/kona-desktop-still.png"><img src="https://raw.githubusercontent.com/Denoax/konata-hyprland-dotfiles/0245dc8417847d5ebf4cfa71b369112e3a106269/showcase/assets/v3/kona-desktop.gif" alt="Kona Desktop — dashboard, music, performance and launcher in Hyprland" width="100%" align="left"></picture></a>
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
 <a href="https://github.com/Denoax/Kattis"><img src="./assets/tabs/kattis-static-banner.webp" alt="Competitive Programming — Open Kattis C++ solutions" width="100%" align="left"></a>
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
-<a href="https://github.com/Denoax/visual-music"><img src="https://raw.githubusercontent.com/Denoax/visual-music/a19bdd982c13a042e4756b36730f3b017fae504e/showcase/github/visual-music.svg" alt="Visual Music — waves of amber and blue light" width="100%" align="left"></a>
+<a href="https://github.com/Denoax/visual-music"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Denoax/visual-music/8a13601347615aa2e5015266a984cffa48326e00/showcase/github/visual-music-still.png"><img src="https://raw.githubusercontent.com/Denoax/visual-music/8a13601347615aa2e5015266a984cffa48326e00/showcase/github/visual-music.gif" alt="Visual Music — flying across the moving LED floor" width="100%" align="left"></picture></a>
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
 <a href="https://www.linkedin.com/in/mani-marami-milani-8713a7309/"><img src="./assets/tabs/canada-flag-hd-loop.gif" alt="Government of Canada and Agriculture and Agri-Food Canada — real Canadian flag in the wind" width="100%" align="left"></a>
 <br clear="all">

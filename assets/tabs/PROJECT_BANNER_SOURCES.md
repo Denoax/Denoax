@@ -107,4 +107,4 @@ The [Kattnip project](https://github.com/Denoax/Kattnip-site) sits between Portf
 
 ## Kona Desktop and Visual Music
 
-The two rows use the original 990 × 352 SVGs from their project repositories. [Kona Desktop](https://github.com/Denoax/konata-hyprland-dotfiles/blob/main/showcase/MOTION_SOURCE.md#dawn-over-the-pass) pairs a layered alpine skyline with Bodoni Moda. [Visual Music](https://github.com/Denoax/visual-music/tree/main/showcase/github) uses two travelling bands of light and a Fraunces wordmark. Both respect reduced motion. The earlier GIFs remain available as historical captures.
+These rows use the same GIFs as their project READMEs. [Kona Desktop](https://github.com/Denoax/konata-hyprland-dotfiles/blob/main/showcase/MOTION_SOURCE.md#desktop-tour-banner) shows the real shell and launcher. [Visual Music](https://github.com/Denoax/visual-music/tree/main/showcase/github) uses a recorded flight over the LED floor. Each link points to the original project. The stills come from the first frame of each loop.
