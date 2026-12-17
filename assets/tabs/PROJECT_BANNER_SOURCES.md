@@ -119,6 +119,10 @@ The [animated banner](government-of-canada.gif) links to Mani’s LinkedIn profi
 
 The 1080 × 384 GIF runs for 4.32 seconds at 25 fps. Visitors who prefer reduced motion see the [opening frame](government-of-canada-still.png). The [earlier flag footage](canada-flag-source.json) remains archived.
 
+## Competitive Programming
+
+The banner follows the knight search in [Hiding Places](https://github.com/Denoax/Kattis/blob/main/assets/MOTION_SOURCE.md#hiding-places). The profile and the repository share the 7.2-second animation and the same reduced-motion still. The profile links to the repository, where the banner opens Mani’s Open Kattis profile.
+
 ## Profile dividers
 
-A [silver divider](project-divider-silver.svg) separates each pair of banners. A one-pixel line tapers in brightness toward the edges. Three diagonal strokes stay centred at every width. The divider stays still as the banners play.
+A [single graphite line](project-divider-mist.svg) fades toward both edges. Its five-pixel strip stays the same height at every width.

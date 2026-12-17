@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="5">
+  <defs>
+    <linearGradient id="thread">
+      <stop stop-color="#101318"/>
+      <stop offset=".5" stop-color="#393e46"/>
+      <stop offset="1" stop-color="#101318"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="5" fill="#0b0e12"/>
+  <rect y="2" width="100%" height="1" fill="url(#thread)"/>
+</svg>
