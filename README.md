@@ -19,6 +19,8 @@
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
 <a href="https://github.com/Denoax/visual-music"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Denoax/visual-music/8a13601347615aa2e5015266a984cffa48326e00/showcase/github/visual-music-still.png"><img src="https://raw.githubusercontent.com/Denoax/visual-music/8a13601347615aa2e5015266a984cffa48326e00/showcase/github/visual-music.gif" alt="Visual Music — flying across the moving LED floor" width="100%" align="left"></picture></a>
 <img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
+<a href="https://github.com/Denoax/janktrace"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Denoax/janktrace/dc6b9d29336f22c56c38f63ee1dc26759a8fc73a/showcase/janktrace-still.png"><img src="https://raw.githubusercontent.com/Denoax/janktrace/dc6b9d29336f22c56c38f63ee1dc26759a8fc73a/showcase/janktrace.gif" alt="janktrace — two long tasks on the renderer main thread, 80 ms at +19 ms and 60 ms at +119 ms" width="100%" align="left"></picture></a>
+<img src="./assets/tabs/project-divider-gradient.svg" alt="" width="100%" height="3" align="left">
 <a href="https://www.linkedin.com/in/mani-marami-milani-8713a7309/"><img src="./assets/tabs/canada-flag-hd-loop.gif" alt="Government of Canada and Agriculture and Agri-Food Canada — real Canadian flag in the wind" width="100%" align="left"></a>
 <br clear="all">
 </div>
