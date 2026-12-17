@@ -125,4 +125,4 @@ The orange cat from the original [Open Kattis banner](https://github.com/Denoax/
 
 ## Profile dividers
 
-A [silver rule with a centered diamond](project-divider-pearl.svg) separates each pair of projects. The line fades toward the edges and the strip stays nine pixels high at every width.
+Each [silver divider](project-divider-glide.svg) is four pixels tall. Two highlights travel from the diamond to the edges every four seconds. The line and diamond stay still when reduced motion is enabled.
