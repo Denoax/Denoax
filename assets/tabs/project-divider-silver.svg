@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="11">
+  <defs>
+    <linearGradient id="base" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050608"/>
+      <stop offset="35%" stop-color="#111316"/>
+      <stop offset="50%" stop-color="#131518"/>
+      <stop offset="65%" stop-color="#111316"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </linearGradient>
+    <linearGradient id="line" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#191b20"/>
+      <stop offset="7%" stop-color="#3a3e44"/>
+      <stop offset="18%" stop-color="#878b94"/>
+      <stop offset="24%" stop-color="#5a5e65"/>
+      <stop offset="32%" stop-color="#525760"/>
+      <stop offset="40%" stop-color="#8c9096"/>
+      <stop offset="47%" stop-color="#babec4"/>
+      <stop offset="50%" stop-color="#dedfdc"/>
+      <stop offset="53%" stop-color="#babec4"/>
+      <stop offset="60%" stop-color="#8c9096"/>
+      <stop offset="68%" stop-color="#525760"/>
+      <stop offset="76%" stop-color="#5a5e65"/>
+      <stop offset="82%" stop-color="#878b94"/>
+      <stop offset="93%" stop-color="#3a3e44"/>
+      <stop offset="100%" stop-color="#191b20"/>
+    </linearGradient>
+    <linearGradient id="metal" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a7adb5"/>
+      <stop offset="21%" stop-color="#f8f8f4"/>
+      <stop offset="43%" stop-color="#dae0e6"/>
+      <stop offset="64%" stop-color="#858a90"/>
+      <stop offset="87%" stop-color="#d0d2d2"/>
+      <stop offset="100%" stop-color="#f7f7f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="11" fill="url(#base)"/>
+  <rect width="100%" height="1" y="5" fill="url(#line)"/>
+  <svg x="50%" width="100" height="11" overflow="visible">
+    <g transform="translate(0 5.5)">
+      <path d="M-20 -.5h40v1H-20Z" fill="#131518"/>
+      <path d="M-5.66 -3.5h2.6l-4.48 7h-2.6Z" fill="url(#metal)" opacity="0.73"/>
+      <path d="M0.94 -3.5h2.6l-4.48 7h-2.6Z" fill="url(#metal)" opacity="1"/>
+      <path d="M7.54 -3.5h2.6l-4.48 7h-2.6Z" fill="url(#metal)" opacity="0.73"/>
+      <path d="M-33 0H-20M20 0H33" stroke="#e4e6ea"/>
+    </g>
+  </svg>
+</svg>

@@ -115,6 +115,10 @@ The [janktrace](https://github.com/Denoax/janktrace) banner follows Visual Music
 
 ## Government of Canada
 
-The [animated banner](government-of-canada.gif) links to Mani’s experience at Agriculture and Agri-Food Canada. A custom fabric animation carries the maple leaf across the right side. The fabric uses the [Canadian flag geometry](https://github.com/hampusborgos/country-flags/blob/main/svg/ca.svg) from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Canada.svg). The lettering uses Fraunces, DM Sans and Inter.
+The [animated banner](government-of-canada.gif) links to Mani’s LinkedIn profile and lists FSWEP and three co-op terms. A custom fabric animation carries the maple leaf across the right side. The fabric uses the [Canadian flag geometry](https://github.com/hampusborgos/country-flags/blob/main/svg/ca.svg) from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flag_of_Canada.svg). The lettering uses Fraunces and Inter.
 
 The 1080 × 384 GIF runs for 4.32 seconds at 25 fps. Visitors who prefer reduced motion see the [opening frame](government-of-canada-still.png). The [earlier flag footage](canada-flag-source.json) remains archived.
+
+## Profile dividers
+
+A [silver divider](project-divider-silver.svg) separates each pair of banners. A one-pixel line tapers in brightness toward the edges. Three diagonal strokes stay centred at every width. The divider stays still as the banners play.
